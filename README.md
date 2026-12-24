@@ -53,6 +53,23 @@ The objective was to design a scalable, secure, and cost-effective wired and wir
 - Cisco UCS C220 M7 servers
 - Microsoft Visio
 - IPv4, TCP/IP, DHCP and DNS
+## Network Topology Diagrams
+
+### Building Network Architecture
+
+![Building Network Architecture](diagrams/building-topology.png)
+
+### Main Distribution Frame
+
+![Main Distribution Frame](diagrams/mdf-topology.png)
+
+### Residential Wired Infrastructure
+
+![Residential Wired Infrastructure](diagrams/residential-wired.png)
+
+### Residential Wireless Infrastructure
+
+![Residential Wireless Infrastructure](diagrams/residential-wireless.png)
 
 ## Project Deliverables
 
